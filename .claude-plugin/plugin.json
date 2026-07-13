@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/anthropics/claude-code/main/.claude-plugin/plugin.schema.json",
+  "name": "deepl-glossary-translation",
+  "version": "0.1.0",
+  "description": "pdf-spec-mcp と DeepL MCP Server を連携させ、PDF 仕様書 (ISO 32000-2) などを用語統一された日本語に翻訳する Skill。グロッサリー (用語集) の作成・登録・適用までの一連のワークフローをガイドする。",
+  "author": {
+    "name": "shuji-bonji",
+    "email": "bonji@mikuro.jp",
+    "url": "https://github.com/shuji-bonji"
+  },
+  "homepage": "https://github.com/shuji-bonji/deepl-glossary-translation",
+  "repository": "https://github.com/shuji-bonji/deepl-glossary-translation",
+  "license": "MIT",
+  "keywords": [
+    "translation",
+    "deepl",
+    "glossary",
+    "skill",
+    "pdf-spec",
+    "terminology"
+  ]
+}
